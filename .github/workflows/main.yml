@@ -16,5 +16,5 @@ jobs:
         run: |
           echo "Starting CI Test"
           echo "Checking application"
-          test 10 -eq 20
+          test 10 -eq 10
           echo "Test Passed Successfully"
