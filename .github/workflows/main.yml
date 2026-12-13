@@ -2,7 +2,7 @@ name: My First CI
 
 on:
   push:
-    branches: [ "main" ]
+    branches: ["main"]
 
 jobs:
   build:
@@ -10,11 +10,11 @@ jobs:
 
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
-             - name: Run CI Test
+      - name: Run CI Test
         run: |
           echo "Starting CI Test"
           echo "Checking application"
-          test 10 -eq 10
+          test 10 -eq 20
           echo "Test Passed Successfully"
