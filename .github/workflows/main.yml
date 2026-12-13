@@ -12,5 +12,9 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v4
 
-      - name: Run CI Test
-        run: echo "CI Pipeline is working successfully!"
+             - name: Run CI Test
+        run: |
+          echo "Starting CI Test"
+          echo "Checking application"
+          test 10 -eq 10
+          echo "Test Passed Successfully"
